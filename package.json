@@ -1,0 +1,40 @@
+{
+  "name": "elkit-generate-password",
+  "version": "0.0.1",
+  "description": "Generate password cli training project",
+  "main": "index.js",
+  "bin": {
+    "genpass": "index.js"
+  },
+  "scripts": {
+    "start": "node index",
+    "dev": "nodemon index",
+    "lint": "eslint . --ext .js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ochumenno66/package_elkit.git"
+  },
+  "type": "module",
+  "keywords": [
+    "generate password",
+    "password",
+    "cli"
+  ],
+  "author": {
+    "name": "Alena Elhel",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/ochumenno66/elkit-generate-password.git"
+    },
+    "bags": {
+      "url": "https://github.com/ochumenno66/elkit-generate-password/issues"
+    }
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "eslint": "^9.36.0",
+    "nodemon": "^3.1.10",
+    "prettier": "^3.6.2"
+  }
+}
